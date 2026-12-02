@@ -1,0 +1,37 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.lsp.skipparip'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId "com.lsp.skipparip"
+        minSdk 26
+        targetSdk 35
+        versionCode 1
+        versionName "1.0.0"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+        debug {
+            minifyEnabled false
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+}
+
+dependencies {
+    // LSPosed/Xposed runtime provides these at load time. compileOnly avoids the broken
+    // 82 jar artifact on Maven; stubs in src/main/java/de/robv/android/xposed satisfy javac.
+    compileOnly fileTree(dir: 'libs', include: ['*.jar'])
+}

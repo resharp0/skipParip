@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">SkipParip</string>
+    <string name="xposed_description">Bypasses PairIP/Play integrity license screen and RootBeer checks in com.merascene.app (for testing on user-owned device).</string>
+</resources>
