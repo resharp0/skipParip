@@ -14,3 +14,7 @@ LSPosed 模块，用于绕过 **Google Play / PairIP 授权拦截**（例如旁�
 ## 构建
 
 本仓库已配置 **GitHub Actions** 自动构建：Fork 本仓库后，在 Actions 页面启用并运行 workflow，即可下载构建产物（Debug APK）。
+
+## More Customize
+
+[![Telegram](https://img.shields.io/badge/Telegram-2AABEE?style=flat&logo=telegram&logoColor=white)](https://t.me/NullPoint233)

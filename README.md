@@ -14,3 +14,7 @@ It specifically skips the "Get this app from Play" interception popup.
 ## Build
 
 This repository includes **GitHub Actions** automated builds. After forking this repository, enable and run the workflow in the Actions page to download the build artifact (Debug APK).
+
+## More Customize
+
+[![Telegram](https://img.shields.io/badge/Telegram-2AABEE?style=flat&logo=telegram&logoColor=white)](https://t.me/NullPoint233)
