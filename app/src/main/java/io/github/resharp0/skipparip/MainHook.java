@@ -1,4 +1,4 @@
-package com.lsp.skipparip;
+package io.github.resharp0.skipparip;
 
 import android.content.Context;
 import android.os.Bundle;

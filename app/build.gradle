@@ -3,11 +3,11 @@ plugins {
 }
 
 android {
-    namespace 'com.lsp.skipparip'
+    namespace 'io.github.resharp0.skipparip'
     compileSdk 35
 
     defaultConfig {
-        applicationId "com.lsp.skipparip"
+        applicationId "io.github.resharp0.skipparip"
         minSdk 26
         targetSdk 35
         versionCode 1

@@ -1,1 +1,1 @@
--keep class com.lsp.skipparip.MainHook { *; }
+-keep class io.github.resharp0.skipparip.MainHook { *; }
